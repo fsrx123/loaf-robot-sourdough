@@ -31,3 +31,5 @@ packages are required — only the Python standard library.
 ![make.fun badge](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7.svg)
 ![rank](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/fsrx123/loaf-robot-sourdough/rank.svg)
 ![reward](https://make.fun/badge/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7/fsrx123/loaf-robot-sourdough/reward.svg)
+
+Entry for the make.fun bounty: https://make.fun/bounty/u-bryanphan-loaf-achieved-a-flour-dusted-robot-s-fd7d35c7
